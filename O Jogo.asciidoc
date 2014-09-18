@@ -1,7 +1,7 @@
 Neste documento iremos utilizar os termos em inglês para as palavras chaves presentes no gameplay. 
 
 
-==Game mechanics
+== Game mechanics
 
 === Game Loop
 	O componente central da mecânica do jogo do ponto de vista da programação é o Game Loop, neste loop são processadas as entradas dos jogadores, as decisões dos componentes de AI e os sistemas do jogo (com as regras que compões a mecânica do jogo).
@@ -43,27 +43,27 @@ Iremos utilizar neste projeto as seguintes unidades de medida:
 
 Descrição dos elementos. 
 
- === Characters
+* Characters
  São os avatares controlados pelos jogadores. Criam bombas e adquirem mais poder por meio dos Powerups explicados em seguida. Também podem ser controlados por AI em modo combate ou como Boss (oponente que oferece maior dificuldade ao final de uma fase).
 
-
-=== Monsters
+* Monsters
  Se movimentam e não lançam bombas. Alguns possuem habilidades como atravessar Soft Blocks e causar explosões. 
 
-=== Powerup
+* Powerup
 São ítens que modificam as características de um Character (como velocidade, máximo de Bombs, força da Bomb, capacidade de atravessar Soft Blocks). Aparecem no Grid de forma aparentemente aleatória quando um Monster ou Soft Block é destruído. 
 
-=== Hard Blocks
+* Blocks
+** Soft Blocks
 São blocos no Grid que não são destrutíveis por explosões. Não podem ser atravessados.
 
-=== Soft Blocks
+** Hard Blocks
 Os blocos que podem ser destrutíveis com explosões. Normalmente Monsters ou Characters não podem ocupar a mesma posição no Grid que um Soft Block, no entanto, Characters podem adquirir um Powerup que o permitem ocupar a mesma célula que um Soft Block e utilizar esta célula como caminho. Alguns Monsters podem atravessar Soft Blocks. 
 
-=== Bombs
+* Bombs
 Geram Explosões
 	Podem se movimentar no grid quando sofrerem um Kick (chute) por um Character que possui esse Powerup.
 
-=== Explosion
+* Explosion
 	Se propagam, duram um tempo limitado e se extinguem. Causam danos em Characters, Monster. Destroem Soft Blocks. 
 
 
