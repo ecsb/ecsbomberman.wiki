@@ -12,7 +12,7 @@ O componente central da mecânica do jogo do ponto de vista da programação é 
 Apesar de o jogo parecer contínuo iremos falar neste documento em turnos. Cada turno é uma passagem pelo game loop.
 	
 === Bomberman Mechanics
-* Game World
+==== Game World
 
 O mundo em que acontece o jogo no bomberman é um grid de dimensões arbitrárias. Iremos adotar o tamanho padrão como 13 (horizontal) por 11 (vertical) que são as dimensões do grid nos jogos multplayers nos títulos Bomberman de 1 a 5, as versões desenvolvidas para o Super Nintendo. 
 
