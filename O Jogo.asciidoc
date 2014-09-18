@@ -1,10 +1,7 @@
-O Jogo
-_______
-
 Neste documento iremos utilizar os termos em inglês para as palavras chaves presentes no gameplay. 
 
 
-== Game mechanics
+==Game mechanics
 
 === Game Loop
 	O componente central da mecânica do jogo do ponto de vista da programação é o Game Loop, neste loop são processadas as entradas dos jogadores, as decisões dos componentes de AI e os sistemas do jogo (com as regras que compões a mecânica do jogo).
