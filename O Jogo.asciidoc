@@ -94,5 +94,6 @@ Iteram sobre os TADs de determinados tipos aplicando regras. Como resultado das 
 Objetos criados para representar a ocorrência de uma situação. São uma forma de comunicação entre os sistemas.
 
 Exemplo de Eventos são:
+
 CollisionEvent :: Uma entidade tenta ocupar uma celula já ocupada por outra entidade
-TriggeredBombEvent :: Uma Bomb foi ativa e está pronta para iniciar uma explosão
+TriggeredBombEvent :: Uma Bomb foi disparada e está pronta para iniciar uma explosão
