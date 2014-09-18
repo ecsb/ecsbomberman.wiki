@@ -62,8 +62,7 @@ São blocos no Grid que não são destrutíveis por explosões. Não podem ser a
 Os blocos que podem ser destrutíveis com explosões. Normalmente Monsters ou Characters não podem ocupar a mesma posição no Grid que um Soft Block, no entanto, Characters podem adquirir um Powerup que o permitem ocupar a mesma célula que um Soft Block e utilizar esta célula como caminho. Alguns Monsters podem atravessar Soft Blocks. 
 
 * Bombs
-Geram Explosões
-Podem se movimentar no grid quando sofrerem um Kick (chute) por um Character que possui esse Powerup.
+Geram Explosões. Podem se movimentar no grid quando sofrerem um Kick (chute) por um Character que possui esse Powerup.
 
 * Explosion
 Se propagam, duram um tempo limitado e se extinguem. Causam danos em Characters, Monster. Destroem Soft Blocks. 
@@ -71,24 +70,24 @@ Se propagam, duram um tempo limitado e se extinguem. Causam danos em Characters,
 == Arquitetura
 Utilizaremos o padrão de arquitetura Entity-component-system (ECS). 
 
-Entites: representam um elemento do jogo. São containers de componentes.
+*Entites: representam um elemento do jogo. São containers de componentes.
 
 Iremos utilizar Entities para representar:
-*Character
-*Bomb
-*Hard/Soft Blocks
-*Monster
-*Powerup
+**Character
+**Bomb
+**Hard/Soft Blocks
+**Monster
+**Powerup
 
-Components (TADs): os dados de um aspecto de um elemento que interage com o mundo do jogo.  
+*Components (TADs): os dados de um aspecto de um elemento que interage com o mundo do jogo.  
 
-*Placement (posição e orientação)
-*ExplosionBarrier (como interfere no caminho de uma explosão )
-*Explosion
-*BombDropper
-*Health (quantas vidas)
-*Physical (posição, velocidade)
-*PowerupType
+**Placement (posição e orientação)
+**ExplosionBarrier (como interfere no caminho de uma explosão )
+**Explosion
+**BombDropper
+**Health (quantas vidas)
+**Physical (posição, velocidade)
+**PowerupType
 
 
 == Systems (Controllers):
@@ -99,5 +98,5 @@ Objetos criados para representar a ocorrência de uma situação. São uma forma
 
 Exemplo de Eventos são:
 *CollisionEvent (Uma entidade tenta ocupar uma celula já ocupada por outra entidade)
-*TriggeredBombEvent (Uma Bomb foi ativa e está pronta para iniciar uma explosão)
-	
+*TriggeredBombEvent (Uma Bomb foi ativa e está pronta para iniciar uma explosão
+) 
