@@ -1,11 +1,13 @@
 == Módulos 
 
 === Bomb Module
-==== Dados / TAD
-* Bomb (TAD)
+==== TAD
+* Bomb
 
 ==== Lógica
 * BombController
+
+==== Eventos de Saída
 * TriggeredBombEvent
 
 ==== Teste
