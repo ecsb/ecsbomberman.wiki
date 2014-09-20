@@ -1,5 +1,6 @@
 == Arquitetura
-Utilizaremos o padrão de arquitetura Entity-component-system (ECS). 
+
+Utilizaremos o padrão de arquitetura Entity-component-system (ECS) para implementar os módulos de _simulação_ do jogo. Os módulos de simulação são responsáveis por implementar as regras do jogo como movimento dos personagens e contagem de vidas.
 
 === Entites
 
@@ -24,7 +25,6 @@ Os dados de um aspecto de um elemento que interage com o mundo do jogo.  São os
 ** Physical (posição, velocidade)
 ** PowerupType
 
-
 === Systems (ou Controllers):
 Iteram sobre os TADs de determinados tipos aplicando regras. Como resultado das regras podem ocorrer mudanças dos dados dos TADs ou criação de Events.
 
@@ -39,5 +39,6 @@ TriggeredBombEvent :: Uma Bomb foi disparada e está pronta para iniciar uma exp
 NOTE: Events, Components e Systems são implementados como classes Java.
 
 === Diretivas da Arquitetura
+
 * Systems não chamam uns aos outros
 * Systems se comunicacam criando e consumindo Events e modificando Components.
