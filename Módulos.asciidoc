@@ -10,8 +10,62 @@ Módulos Simuladores
 == Block System
 
 
+
+
 === CollisionEvent
 Explosion - Soft Block:: remove Soft Block e lança evento Destroied(Softblock, Position)
+
+
+Life Module
+------------
+
+O módulo life do jogo tem o intuito de contabilizar a quantidade de vida dos characters e monsters. O módulo recebe uma lista de eventos que são gerados por outros sistemas, e analisa-os buscando aqueles eventos que devem ser tratados por ele. Como saída, o módulo gera o evento de retirada de character ou de monster, quando a pontuação de vida atinge o valor zero.
+
+=== Responsabilidades
+
+* Tratar events que levem a danos em characters ou monsters
+* Gerar events de retirada de character e monsters qquando suas vidas atingirem o valor zero
+* Tratar events de adição de vida (gerado na aquisição de um Powerup 1-Up)
+
+=== Components 
+* Life
+** health (número de dados que a entity pode receber sem que seja iniciada uma nova tentativa)
+** availableTries (número de tentativas)
+
+=== 
+* LifeController
+
+Dano de um Character 
+* Conta vidas
+* Cria um novo Character se for Single Mode e possui vidas
+* Cria Evento
+
+Dano em Monster
+* Quando destruido cria um evento ~Destroyed~
+
+=== Events
+
+~Tratados~
+
+* CollisionEvent 
+Monster - Character:: Dano no character, se tiver vida character fica invencível pro alguns segundos.
+Explosion - Character, Monters: gera dano
+Character, Monster - Explosion: gera dano
+Bomb - Monster:: gera dano no Monster
+Bomb - Character:: 
+
+~Gerados~
+
+* DestructedEvent
+
+
+~Invencible~
+
+Em determinadas situações um Character ou Monster pode ficar invencível.
+Esta característica evita dados.
+Esta característica dura um tempo limitado (270 turnos)
+Character é invencível ao ser criado.
+
 
 == Collision Module
 * Placement (TAD)
@@ -106,67 +160,14 @@ Explosion Throuth - Não afetam explosões:
 
 CollisionEvent
 
-== Life Module
-
-O módulo life do jogo tem o intuito de contabilizar a quantidade de vida dos characters e monsters. O módulo recebe uma lista de eventos que são gerados por outros sistemas, e analisa-os buscando aqueles eventos que devem ser tratados por ele. Como saída, o módulo gera o evento de retirada de character ou de monster, quando a pontuação de vida atinge o valor zero.
-
-=== Responsabilidades
-
-* Tratar events que levem a danos em characters ou monsters
-* Gerar events de retirada de character e monsters qquando suas vidas atingirem o valor zero
-* Tratar events de adição de vida (gerado na aquisição de um Powerup 1-Up)
-
-=== Components 
-* Life
-** health (número de dados que a entity pode receber sem que seja iniciada uma nova tentativa)
-** availableTries (número de tentativas)
-
-=== 
-* LifeController
-
-Dano de um Character 
-* Conta vidas
-* Cria um novo Character se for Single Mode e possui vidas
-* Cria Evento
-
-Dano em Monster
-* Quando destruido cria um evento ~Destroyed~
-
-=== Events
-
-~Tratados~
-
-* CollisionEvent 
-Monster - Character:: Dano no character, se tiver vida character fica invencível pro alguns segundos.
-Bomb - Monster:: gera dano no Monster
-Bomb - Character::
-Explosion - Character::
-Explosion - Monster::
-* Character, Monster - Explosion: gera dano
-* Explosion - Character, Monters: gera dano
-
-~Gerados~
-
-* TriggeredBombEvent
-
-=== CollisionEvent
-
-
-
-~Invencible~
-
-Em determinadas situações um Character ou Monster pode ficar invencível.
-Esta característica evita dados.
-Esta característica dura um tempo limitado (270 turnos)
-Character é invencível ao ser criado.
-
 
 == Movement Module
+
 *Placement (TAD)
 *MovimentController
 MovimentController
-	-Um character ou monster se movimentam por default a 1/8 c/t (um dezesseis avos células por turno)
-	-A distância percorrida aumenta em 1/8 por turno com a aquisição do PowerUp SpeedUp. 
+Um character ou monster se movimentam por default a 1/8 c/t (um dezesseis avos células por turno)
+A distância percorrida aumenta em 1/8 por turno com a aquisição do PowerUp SpeedUp. 
 
 
 == Score Module
