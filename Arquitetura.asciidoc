@@ -36,7 +36,7 @@ Exemplo de Eventos são:
 CollisionEvent :: Uma entidade tenta ocupar uma celula já ocupada por outra entidade
 TriggeredBombEvent :: Uma Bomb foi disparada e está pronta para iniciar uma explosão
 
-NOTA: Events são implementados como classes Java.
+NOTE: Events, Components e Systems são implementados como classes Java.
 
 === Diretivas da Arquitetura
 * Systems não chamam uns aos outros
