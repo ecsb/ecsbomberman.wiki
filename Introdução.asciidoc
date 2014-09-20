@@ -1,15 +1,9 @@
-Neste documento iremos utilizar os termos em inglês para as palavras chaves presentes no gameplay. 
 
+Neste documento iremos estabelecer a nomenclatura utilizada para descrever os elementos do jogo. Iremos utilizar os termos em inglês para as palavras chaves. 
+
+O objetivo principal do jogo Bomberman é que os characters completem as fases depositando bombs em ordens e lugares estratégicos para destruir obstáculos e monsters.
 
 == Game mechanics
-
-=== Game Loop
-
-O componente central da mecânica do jogo do ponto de vista da programação é o Game Loop, neste loop são processadas as entradas dos jogadores, as decisões dos componentes de AI e os sistemas do jogo (com as regras que compões a mecânica do jogo).
-
-=== Turnos
-
-Apesar de o jogo parecer contínuo iremos falar neste documento em turnos. Cada turno é uma passagem pelo game loop.
 	
 === Bomberman Mechanics
 ==== Game World
@@ -33,6 +27,14 @@ Para dar uma impressão fluída de movimento alguns elementos podem ter posiçõ
 Os elementos que se movem no jogo, se movem em subdivisões de células e podem gastar mais de um turno para atravessar de uma célula a outra. Subdivisões de células são consideradas apenas pelo sistema de movimento, as outras regras do jogo são aplicada dependendo da célula que a entidade se encontra. 
 
 NOTE: Todas as regras do jogo exceto o movimento são especificadas em relação as células em que estão as entidades do jogo.
+
+=== Game Loop
+
+O componente central da mecânica do jogo do ponto de vista da programação é o Game Loop, neste loop são processadas as entradas dos jogadores, as decisões dos componentes de AI e os sistemas do jogo (com as regras que compões a mecânica do jogo).
+
+=== Turnos
+
+Apesar de o jogo parecer contínuo iremos falar neste documento em turnos. Cada turno é uma passagem pelo game loop.
 
 ==== Medidas
 Iremos utilizar neste projeto as seguintes unidades de medida:
