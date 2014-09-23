@@ -1,0 +1,18 @@
+Para adicionar o projeto no github, usando a interface do eclipse, tem-se que, antes de tudo, instalar o plugin do Git [http://marketplace.eclipse.org/node/1336] e criar, no github, um novo repositório.
+
+Terminada essa fase, é só:
+
+. Clicar no projeto: Team -> Share Project -> Git
+. Escolher um local na sua máquina em que esse repositório estará e clique em Finish;
+. Adicionar um controle de versão ao projeto: Team -> Add to Index
+. E fazer o commit: Team -> Remote -> Push
+. Preencher:
+** URI: https://github.com/seu_nome/bomberman.git
+** HOST: github.com/
+** REPOSITORY PATH: /seu_nome/bomberman
+** PROTOCOL: HTTPS
+** USER: seu_usuario_git
+** PASSWORD: sua_senha_git
+. Clicar em Next
+. Nessa nova tela, clicar em ADD ALL BRANCHES SPEC e Finish
+
