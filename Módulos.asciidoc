@@ -2,6 +2,7 @@
 Módulos Simuladores
 ====================
 
+
 Life Module
 ------------
 
@@ -73,7 +74,7 @@ Bomb Module
 ** ExplosionStartedEvents são criados criados com bombRange da Bomb que originou o evento.
 * Dispara bombs que estiverem no range de uma explosão (tratando o InAnExplosionEvent)
 
-Disparar Bomb :: Cria um evento ExplosionStartedEvent, remove a Bomb do Grid.
+Disparar Bomb :: Cria um evento ExplosionStartedEvent e remove a Bomb do Grid.
 
 === Components 
 Components que interagem com este módulo:
@@ -101,7 +102,7 @@ Collision Event::
 
 ==== Events Gerados
 
-* ExplosionStartedEvent:: Bomb foi disparada
+ExplosionStartedEvent:: Bomb foi disparada
 
 === Testes
 
@@ -194,6 +195,7 @@ pontos
 
 === Components 
 Components que interagem com este módulo:
+
 * Score
 ** total
 
@@ -226,17 +228,15 @@ No jogo Bomberman characters podem adquirir itens que modificam suas habilidades
 
 === Components
 Components que interagem com este módulo:
+
 * CellPosition
 * PowerupType
 ** TypeId 
-
 * BombDropper
 * Life
 * Action
 
 === System
-Ao iniciar identifica quais os powerups disponíveis. 
-
 
 ==== Eventos Tratados
 
@@ -252,7 +252,7 @@ PowerUpAquiredEvent:: Evento criado quando um PowerUp é adquirido.
 
 === Testes
 
-createPowerUpTest:: Testa se estão sendo criados powerups no Grid.
+createPowerUpTest:: Testa criação de powerups no Grid.
 
 aquirePowerUpTest:: Testa se a aquisição de um PowerUp está sendo identificada e realizada
 
