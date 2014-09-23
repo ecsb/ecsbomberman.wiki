@@ -29,7 +29,7 @@ Os dados de um aspecto de um elemento que interage com o mundo do jogo.  São os
 Iteram sobre os TADs de determinados tipos aplicando regras. Como resultado das regras podem ocorrer mudanças dos dados dos TADs ou criação de Events.
 
 === Events:
-Objetos criados para representar a ocorrência de uma situação. São uma forma de comunicação entre os sistemas.
+Objetos criados para representar a ocorrência de uma situação. São uma forma de comunicação entre os systems.
 
 Exemplo de Eventos são:
 
