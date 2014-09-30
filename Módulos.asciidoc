@@ -89,7 +89,7 @@ Components que interagem com este módulo:
 
 === System 
 
-* BombController
+* BombSystem
 
 ==== Events Tratados
 
