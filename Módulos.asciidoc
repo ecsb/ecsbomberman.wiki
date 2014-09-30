@@ -2,6 +2,10 @@
 Módulos Simuladores
 ====================
 
+Introdução
+----------
+Especificaremos nesta seção os módulos simuladores do jogo. Cada módulo é constituido de um system e alguns components e events que o system interage (cria/atualiza).
+
 
 Life Module
 ------------
@@ -92,9 +96,9 @@ Components que interagem com este módulo:
 
 ActionCommandEvent:: *DROP_BOMB*, character insere bomb (se não ultrapassou limite ainda)
 
-TimeOutEvent:: Dispara a Bomb
+TimeOutEvent:: Dispara a Bomb por tempo
 
-InAnExplosionEvent:: Dispara a Bomb
+InAnExplosionEvent:: Dispara a Bomb, a bomb está no range de outra bomb e devem ser disparadas por efeito cascata
 
 Collision Event::
 *Bomb - Monster*: Dispara a Bomb
@@ -190,7 +194,7 @@ Este módulo contabiliza os pontos de um character a partir dos eventos gerados 
 
 === Responsabilidades 
 
-* Contrabiliza ação: interpreta a ação realizada para poder adicionar os
+* Contabiliza ação: interpreta a ação realizada para poder adicionar os
 pontos 
 
 === Components 
@@ -316,7 +320,9 @@ BCollisionATest:: Testa se a colisão foi realizada por B e A
 Movement Module
 ----------------
 
-Este módulo trata do movimento das entidades no grid.
+Este módulo trata do movimento das entidades no grid. 
+
+
 
 === Responsabilidades
 
@@ -339,9 +345,11 @@ MovementCommandEvent:: Comando de movimento de um character ou monster.
 
 === Testes
 
-walkVerticalLineTest:: Testa se a posição da celula do character é atualizada em um movimento por toda a vertical
+walkVerticalLineTest:: Testa se a posição da célula dda entidade é atualizada em um movimento por toda a vertical
 
-walkHorizontalLineTest:: Testa se a posição da celula do character é atualizada em um movimento por toda a horizontal
+walkHorizontalLineTest:: Testa se a posição da célula da entidade é atualizada em um movimento por toda a horizontal
+
+speedTest:: Testa se demora o número correto de turnos para percorrer uma célula.
 
 
 Action Module
