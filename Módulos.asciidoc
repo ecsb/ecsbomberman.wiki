@@ -82,8 +82,8 @@ Disparar Bomb :: Cria um evento ExplosionStartedEvent e remove a Bomb do Grid.
 === Components 
 Components que interagem com este módulo:
 
-* CellPosition
-* Bomb
+* CellPlacement
+* Explosive
 ** BombRange
 ** BombType
 
