@@ -1,5 +1,5 @@
 ifdef::host-github[:ext-relative: .adoc]
-ifndef::host-github[:ext-relative: {outfilesuffix}]
+ifndef::host-github[:ext-relative:]
 
 * link:Arquitetura{ext-relative}[]
 * link:Creating-a-Source-Module{ext-relative}[]
