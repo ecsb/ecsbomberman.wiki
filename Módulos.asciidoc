@@ -230,7 +230,7 @@ No jogo Bomberman characters podem adquirir itens que modificam suas habilidades
 === Components
 Components que interagem com este módulo:
 
-* CellPosition
+* CellPlacement
 * PowerupType
 ** TypeId 
 * BombDropper
@@ -285,7 +285,7 @@ Uma entidade colide com outra quando ela tenta se mover para a célula onde uma 
 === Components 
 Components que interagem com este módulo:
 
-* CellPosition
+* CellPlacement
  
 === System
 
@@ -323,7 +323,7 @@ Este módulo trata do movimento das entidades no grid.
 
 === Responsabilidades
 
-* Mover entidades atualizando o ScreenPosition e o CellPosition 
+* Mover entidades atualizando o ScreenPlacement e o CellPlacement
 ** characters se movimentam por default a 1/8 c/t (células por turno)
 ** monsters movimentam por default a 1/16 c/t (células por turno)
 
@@ -331,8 +331,8 @@ Este módulo trata do movimento das entidades no grid.
 === Components 
 Components que interagem com este módulo:
 
-* CellPosition
-* ScreenPosition
+* CellPlacement
+* ScreenPlacement
 
 ==== Events Tratados
 
@@ -446,7 +446,7 @@ Ao colidir com algo sorteia a próxima posição
 
 === Components
 * BotType
-* CellPosition
+* CellPlacement
 * Bomb
 * Explosion
 * Powerup
