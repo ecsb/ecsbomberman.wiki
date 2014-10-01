@@ -289,11 +289,10 @@ Components que interagem com este módulo:
  
 === System
 
-Para a implementação do Módulo de Colisão, será criada uma classe chamada CollisionController. Essa classe
+Para a implementação do Módulo de Colisão, será criada uma classe chamada CollisionSystem. Essa classe
 receberá a informação do grid da posição dos elementos em um determinado turno e
 retornará uma lista com eventos de colisão.
 
-* BombController
 
 ==== Events Tratados
 
