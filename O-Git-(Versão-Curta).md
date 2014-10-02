@@ -28,6 +28,4 @@ git push origin <nome>
 git status
 - Checa o status do seu branch e confira se você não alterou nada mais e esqueceu de comitar
 
-Fim, você clonou o repositório e criou sua branch e ainda já fez um commit inicial. Claro que isso tudo é no shell, caso você tenha instalado o git no windows tem uma interface lindona para fazer tudo isso com apenas alguns clicks, e nem precisa clonar pelo shell, pode clonar diretamente no site e ela vai abrir na sua interface diretamente e lá terá opções para você criar sua branch e realizar commits de algum arquivo alterado ou criado, e ainda sincronizar com sua branch recém criada, que seria todos estes passos que citei acima.
-
-É isso, não sei se vai dar certo para todo mundo, mas caso tenha algum problema comente abaixo e eu tento ajudar, caso contrário entre nesse oráculo dos programadores que com certeza sua dúvida estará por lá, respondida e explicada ~~ 
+Fim, você clonou o repositório e criou sua branch e ainda já fez um commit inicial. Claro que isso tudo é no shell, caso você tenha instalado o git no windows tem uma interface lindona para fazer tudo isso com apenas alguns clicks, e nem precisa clonar pelo shell, pode clonar diretamente no site e ela vai abrir na sua interface diretamente e lá terá opções para você criar sua branch e realizar commits de algum arquivo alterado ou criado, e ainda sincronizar com sua branch recém criada, que seria todos estes passos que citei acima
