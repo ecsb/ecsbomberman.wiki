@@ -6,6 +6,8 @@ ifndef::host-github[:ext-relative:]
 * link:Arquitetura{ext-relative}[]
 * link:Módulos{ext-relative}[]
 * link:Clone-do-Projeto-via-Eclipse{ext-relative}[Clone do Projeto via Eclipse]
+* link:Utilizando-o-Git{ext-relative}[Utilizando o Git]
+
 
 
 
