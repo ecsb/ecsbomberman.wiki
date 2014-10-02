@@ -8,6 +8,7 @@ ifndef::host-github[:ext-relative:]
 * link:Clone-do-Projeto-via-Eclipse{ext-relative}[Clone do Projeto via Eclipse]
 * link:O-Git-(Versão-Curta){ext-relative}[O Git (Versão Curta)]
 * link:O-Git-(Versão-Longa){ext-relative}[O Git (Versão Longa)]
+* link:O-Git-(via-Eclipse){ext-relative}[O Git (via Eclipse)]
 
 
 
