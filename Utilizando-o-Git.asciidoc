@@ -31,16 +31,16 @@ O processo de trabalho muda da seguinte forma:
 
 O Git enxerga um repositório como um grafo de commits. Cada commit é identificado pelo hash de seu conteúdo. Por exemplo, um repositório que tem 5 commits no branch master e mais 2 commits no branch develop seria assim:
 
-[[Arquivo:grafo_git.png]]
+image:docs/img/grafo_git.png[]
 
 Os nomes em azul são '''hashs''' que identificam os commits. Os nomes em amarelo são '''refs''' que identificam os branches. '''HEAD''' é um ponteiro especial que indica em que lugar do repositório você está.
 
 
-=== As áreas do Git ===
+=== As áreas do Git
 
 Os arquivos sob controle do Git podem estar em uma dessas áreas:
 
-[[Arquivo:areas_git.png]]
+image:docs/img/areas_git.png[]
 
 Working Directory:: Aqui estão os arquivos que você vê em seu disco. As alterações que você fizer, irão alterar os arquivos que estão aqui.
 
@@ -60,27 +60,27 @@ Aqui vamos explicar alguns dos comandos mais comuns do Git.
 
 No terminal, digite:
 
- <font color="brown">apt-get install git-core</font>
+ apt-get install git-core
 
 
 === Configure o Git
 
 Após baixar e instalar o programa, você deve ajustar algumas configurações. Use o comando '''config''' para editar suas prefências. Configure seu nome e email como no exemplo abaixo, substituindo pelas suas informações.
 
- <font color="brown">$ git config --global user.name "Nome Sobrenome"</font>
- <font color="brown">$ git config --global user.email nsobrenome@esec.com.br</font>
+ $ git config --global user.name "Nome Sobrenome"
+ $ git config --global user.email nome.sobrenome@aluno.unb.br
 
 O Git usa os programas padrão para editar arquivos, fazer diff e merge no terminal. Caso você queira usar outros programas, pode trocá-los usando comandos como esses do exemplo:
 
- <font color="brown">$ git config --global core.editor nano</font>
- <font color="brown">$ git config --global diff.tool meld</font>
- <font color="brown">$ git config --global merge.tool meld</font>
+ $ git config --global core.editor nano
+ $ git config --global diff.tool meld
+ $ git config --global merge.tool meld
 
 Se você não conseguir usar algum comando, peça ajuda ao Git. Para ver a ajuda do Git, use o comando '''help'''. Para obter ajuda para um comando específico use help + nome do comando. Exemplos:
 
- <font color="brown">$ git help</font>
+ $ git help
  ...
- <font color="brown">$ git help reset</font>
+ $ git help reset
  ...
 
 
@@ -88,8 +88,8 @@ Se você não conseguir usar algum comando, peça ajuda ao Git. Para ver a ajuda
 
 Para importar um projeto, usando o comando clone. O comando '''clone''' cria um repositório local a partir de um repositório remoto. Por exemplo, para clonar o projeto chamado bomberman, entre na pasta que deseja clonar o projeto com o comando cd, depois digite:
 
- <font color="brown">$ git clone https://github.com/gabrielsr/bomberman.git</font>
- Cloning into 'myproj'...
+ $ git clone https://github.com/gabrielsr/bomberman.git
+ Cloning into 'bomberman'...
  done.
 
 
@@ -97,7 +97,7 @@ Para importar um projeto, usando o comando clone. O comando '''clone''' cria um 
 
 Para ver os arquivos alterados, use o comando '''status'''.
 
- <font color="brown">$ git status</font>
+ $ git status
  # On branch master
  # Your branch is ahead of 'origin/master' by 1 commit.
  #
@@ -117,7 +117,7 @@ O Git vai lhe dizer em qual branch você está, as alterações que você tem na
 
 Para executar sua ferramenta de diff preferida, use o comando '''difftool'''.
 
- <font color="brown">$ git difftool -y</font>
+ $ git difftool -y
  ...
 
 O git irá chamar o programa de diff configurado para cada arquivo modificado. Por padrão, o git pergunta para cada arquivo se você quer ver o diff, a opção '''-y''' evita tantas perguntas.
@@ -127,13 +127,13 @@ O git irá chamar o programa de diff configurado para cada arquivo modificado. P
 
 Use o comando '''add''' para incluir alterações do Working Directory para a Staging Area.
 
- <font color="brown">$ git add .</font>
+ $ git add .
 
 Note que o comando adiciona apenas um arquivo, mas opera de forma recursiva, portanto selecionando o diretório raiz do repositório seleciona todas as alterações.
 
 Use o comando '''commit''' para salvar as alterações selecionadas no Local Repository. O editor que você configurou será aberto para que você escreva uma mensagem de commit.
 
- <font color="brown">$ git commit -a</font>
+ $ git commit -a
  [master 7862799] Mostrando no tutorial.
   2 files changed, 2 insertions(+)
 
@@ -142,13 +142,13 @@ Use o comando '''commit''' para salvar as alterações selecionadas no Local Rep
 
 Se você adicionou um arquivo na Staging Area e quer desfazer essa adição (o arquivo continuará modificado no Working Directory, mas não entrará no próximo commit), use o comando '''reset'''.
 
- <font color="brown">$ git reset -- .</font>
+ $ git reset -- .
 
 O commando opera de forma recursiva (assim como add).
 
 Mas se o que você quer é descartar completamente as alterações, fazendo com que os arquivos no Working Directory e na Staging Area fiquem iguais ao do repositório, use o comando '''checkout'''.
 
- <font color="brown">$ git checkout -- .</font>
+ $ git checkout -- .
 
 Mais um comando recursivo. Você pode fazer checkout de um único arquivo ou, estando na raiz do repositório, fazer checkout de '''.''' (o diretório atual), que irá desfazer todas as suas alterações. Os arquivos ficarão iguais aos de HEAD, caso HEAD aponte para master, por exemplo, eles ficarão iguais eram no último commit de master.
 
@@ -161,7 +161,7 @@ Note que isso irá reverter as alterações de todos os arquivos que existem no 
 
 Use o comando '''push''' para enviar os commits do seu repositório para um remote.
 
- <font color="brown">$ git push</font>
+ $ git push
  ...
  To /Users/fulano/server/myproj.git
     7d2ca00..7862799  master -> master
@@ -173,7 +173,7 @@ Se você não especificar pra qual remote o push será enviado (como em: git pus
 
 Para baixar as alterações presentes em repositórios remotos, use o comando '''pull'''.
 
- <font color="brown">$ git pull</font>
+ $ git pull
  Receiving objects: 100% (29/29), done.
  Resolving deltas: 100% (4/4), done.
 
@@ -181,7 +181,7 @@ Se você não especificar de qual remote baixar as alterações (como em: git pu
 
 Se você possui commits locais e há commits novo no repositório remoto, o git tentará fazer um merge automático das duas alterações. Em caso de sucesso, ele criará um novo commit com o resultado do merge. Esse novo commit aparecerá no grafo do git com dois commit "pais". Para evitar tantas bifurcações no grafo, você pode usar a versão '''pull --rebase'''.
 
- <font color="brown">$ git pull --rebase</font>
+ $ git pull --rebase
  First, rewinding head to replay your work on top of it...
  Applying: little fix
  Applying: forgot to push this
@@ -193,7 +193,7 @@ O git irá voltar o branch atual para antes dos seus commits locais, receber tod
 
 Quando você faz um pull, as alterações em seu repositório podem conflitar com as que você está baixando. O Git vai lhe informar com uma mensagem de conflito. Exemplo:
 
- <font color="brown">$ git pull</font>
+ $ git pull
  ...
  CONFLICT (modify/delete): file3 deleted in 71aaadae7b93f00340962b307121f4a5c99d88a5 and modified in HEAD. Version HEAD of  file3 left in tree.
  Auto-merging file2
@@ -202,7 +202,7 @@ Quando você faz um pull, as alterações em seu repositório podem conflitar co
 
 Se você baixou um programa de merge e configurou seu Git conforme mostrado anteriormente, poderá usar o comando mergetool. O comando '''mergetool''' lhe perguntará o que fazer para cada arquivo com alterações conflitantes após um pull ou merge.
 
- <font color="brown">$ git mergetool -y</font>
+ $ git mergetool -y
  ...
  Normal merge conflict for 'file2':
    {local}: modified file
