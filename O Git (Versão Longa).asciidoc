@@ -153,9 +153,13 @@ Mas se o que você quer é descartar completamente as alterações, fazendo com 
 
 Mais um comando recursivo. Você pode fazer checkout de um único arquivo ou, estando na raiz do repositório, fazer checkout de '''.''' (o diretório atual), que irá desfazer todas as suas alterações. Os arquivos ficarão iguais aos de HEAD, caso HEAD aponte para master, por exemplo, eles ficarão iguais eram no último commit de master.
 
-Note que isso irá reverter as alterações de todos os arquivos que existem no repositório. Se você criou um arquivo novo, o git não irá mexer nele. Para descartar as alterações de arquivos que o git ainda não conhece:
+Note que isso irá reverter as alterações de todos os arquivos que existem no repositório. Se você criou um arquivo novo, o git não irá mexer nele.
 
-'''use a boa e velha lixeira'''.
+Para descartar as alterações de arquivos que o git ainda não conhece utilize _git clean_.
+
+ $git clean
+
+Limpa o working tree recursivamento removendo arquivos que não estão versionados. Normalmente apenas arquivos desconhecidos pelo Git são removidos, mas com a opção -x especificada, também arquivos ignorados serão removidos. Ao utilizar _git clean -x_ arquivos do projeto Eclipse serão removidos.
 
 
 === Envie suas alterações para outros repositórios
