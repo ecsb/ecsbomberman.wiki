@@ -1,4 +1,5 @@
-Welcome to the bomberman wiki!
+A Bomberman Clone coded together by 
+PS 2/2014 - UnB - Universidade de Brasília
 
 ifdef::host-github[:ext-relative: .adoc]
 ifndef::host-github[:ext-relative:]
