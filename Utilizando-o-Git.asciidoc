@@ -1,10 +1,6 @@
 Entendendo o Git
 ----------------
 
-[[img-eclipse_pacotes]]
-.Visualização de Pacotes após importação bem sucedida no Eclipse
-image::/docs/img/eclipse_pacotes.png[]
-
 O Git é um sistema de controle de versão. O Git é muito poderoso, mas também complexos. É preciso entender alguns conceitos básicos para conseguir trabalhar com ele.
 O Git é um sistema de controle de versão distribuído.
 
@@ -16,7 +12,7 @@ O Git é um sistema de controle de versão distribuído.
 * Branches são linhas evolutivas independentes do software
 * Merges são operações de união entre Branches
 
-O processo de trabalho muda da seguinte forma:
+A sequência de trabalho é a seguinte:
 
 |===
 | Operação   | Explicação
@@ -35,7 +31,8 @@ O processo de trabalho muda da seguinte forma:
 
 O Git enxerga um repositório como um grafo de commits. Cada commit é identificado pelo hash de seu conteúdo. Por exemplo, um repositório que tem 5 commits no branch master e mais 2 commits no branch develop seria assim:
 
-image:docs/img/grafo_git.png[]
+image::https://github.com/gabrielsr/bomberman/blob/master/docs/img/Grafo_git.png[Grafo Git]
+
 
 Os nomes em azul são '''hashs''' que identificam os commits. Os nomes em amarelo são '''refs''' que identificam os branches. '''HEAD''' é um ponteiro especial que indica em que lugar do repositório você está.
 
@@ -44,7 +41,7 @@ Os nomes em azul são '''hashs''' que identificam os commits. Os nomes em amarel
 
 Os arquivos sob controle do Git podem estar em uma dessas áreas:
 
-image:docs/img/areas_git.png[]
+image::https://github.com/gabrielsr/bomberman/blob/master/docs/img/areas_git.png[Areas Git]
 
 Working Directory:: Aqui estão os arquivos que você vê em seu disco. As alterações que você fizer, irão alterar os arquivos que estão aqui.
 
