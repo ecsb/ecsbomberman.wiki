@@ -1,6 +1,10 @@
 Entendendo o Git
 ----------------
 
+[[img-eclipse_pacotes]]
+.Visualização de Pacotes após importação bem sucedida no Eclipse
+image::/docs/img/eclipse_pacotes.png[]
+
 O Git é um sistema de controle de versão. O Git é muito poderoso, mas também complexos. É preciso entender alguns conceitos básicos para conseguir trabalhar com ele.
 O Git é um sistema de controle de versão distribuído.
 
