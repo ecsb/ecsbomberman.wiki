@@ -82,7 +82,7 @@ TIP: O EntityManager deve ser chamado apenas por Systems (não por Events ou Com
 === Diretivas da Arquitetura
 
 * Systems não chamam uns aos outros
-* Systems se comunicacam criando e consumindo Events e modificando Components.
+* Systems se comunicam criando e consumindo Events e modificando Components.
 
 
 === Diretivas para Escrever Testes
