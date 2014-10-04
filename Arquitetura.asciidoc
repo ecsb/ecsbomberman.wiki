@@ -39,7 +39,7 @@ Exemplo de Eventos são:
 CollisionEvent :: Uma entidade tenta ocupar uma celula já ocupada por outra entidade
 TriggeredBombEvent :: Uma Bomb foi disparada e está pronta para iniciar uma explosão
 
-NOTE: Events são implementados como classes Java.
+NOTE: Events são implementados como classes Java. Events devem estender a classe Event. Events possuem apenas dados ou seja atributos e métodos getters e setters. Events não possuem regras do jogo.
 
 === Systems (ou Controllers):
 
@@ -73,13 +73,11 @@ A Bomb dispara. A explosão se propaga.
 
 ////
 
-=== Engine
+=== Entity Manager
 
-O Objeto Engine une todo o resto. Possui duas responsabilidades principais:
+O EntityManager é responsável por manter o modelo do jogo. Ele armazena e permite os Systems acessarem os Components e Events presentes no jogo atual.
 
-* Criar o GameModel
-* Gerenciar o conjunto de Systems
-
+TIP: O EntityManager deve ser chamado apenas por Systems (não por Events ou Components)
 
 === Diretivas da Arquitetura
 
