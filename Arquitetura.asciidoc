@@ -19,9 +19,10 @@ Os components são apenas dados, eles não contém a lógica do jogo. Components
 
 Exemplos Components possíveis no Bomberman :
 
-* CellPosition (para regras do jogo, posição no Grid)
-* ScreenPosition (para renderização, posição e orientação)
+* CellPlacement (para regras do jogo, posição no Grid)
+* ScreenCellPlacement (para renderização, posição e orientação)
 * ExplosionBarrier (como interfere no caminho de uma explosão )
+* Movable (como a entidade se move no grid)
 * Explosion
 * Score
 * BombDropper
