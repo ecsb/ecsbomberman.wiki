@@ -32,14 +32,17 @@ Exemplos Components possíveis no Bomberman :
 
 
 === Events:
-Objetos criados para representar a ocorrência de uma situação. São uma forma de comunicação entre os systems.
+Representar a ocorrência de uma situação no jogo. São uma forma de comunicação entre os systems. 
+Events possuem apenas dados. Events são implementados como classes Java que possuem apenas seja atributos e métodos getters e setters.
 
 Exemplo de Eventos são:
 
 CollisionEvent :: Uma entidade tenta ocupar uma celula já ocupada por outra entidade
 TriggeredBombEvent :: Uma Bomb foi disparada e está pronta para iniciar uma explosão
 
-NOTE: Events são implementados como classes Java. Events devem estender a classe Event. Events possuem apenas dados ou seja atributos e métodos getters e setters. Events não possuem regras do jogo.
+Existe um único system que cria eventos de um determinado tipo mas vários systems podem tratar eventos criados por outros systems. Events não possuem regras do jogo.
+
+NOTE: Events são implementados como classes Java. Events devem estender a classe Event. Events possuem apenas dados ou seja atributos e métodos getters e setters.
 
 === Systems (ou Controllers):
 
