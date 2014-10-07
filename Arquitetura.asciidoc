@@ -12,7 +12,6 @@ Iremos utilizar Entities para representar:
 * Hard/Soft Blocks
 * Monster
 * Powerup
-* Explosion
 
 
 NOTE: Entidades não possuem classes próprias, as entidades serão diferenciadas pelos componentes associados. Uma entidade concretamente é apenas um ID.
