@@ -1,4 +1,5 @@
 == Components de Cada Entity
+Cada entidade será criada com os seguintes components:
 
 Character::
 * CellPlacement
