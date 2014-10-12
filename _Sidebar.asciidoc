@@ -5,8 +5,8 @@ ifndef::host-github[:ext-relative:]
 * link:Introdução{ext-relative}[]
 * link:Arquitetura{ext-relative}[]
 * link:Módulos{ext-relative}[]
-* link:O-Git-(Versão-Longa){ext-relative}[O Git]
-* link:O-Git-(Versão-Curta){ext-relative}[O Git (Resumo)]
+* link:O-Git-{ext-relative}[O Git]
+* link:O-Git-(Resumo){ext-relative}[O Git (Resumo)]
 * link:O-Git-(via-Eclipse){ext-relative}[O Git (via Eclipse)]
 
 
