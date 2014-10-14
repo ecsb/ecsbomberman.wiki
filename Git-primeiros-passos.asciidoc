@@ -52,4 +52,4 @@ Volte a interface web do github, na página do seu repositório
 
 . Parabéns!! Você realizou sua primeira contribuição em um projeto OpenSource através do GitHub!
 
-Teve dificuldades para concluir este roteiro? Melhore este artigo!
+TIP: Teve dificuldades para concluir este roteiro? Melhore este artigo!
