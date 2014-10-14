@@ -1,4 +1,3 @@
-
 Neste documento iremos estabelecer a nomenclatura utilizada para descrever os elementos do jogo. Iremos utilizar os termos em inglês para as palavras chaves. 
 
 O objetivo principal do jogo Bomberman é que os characters completem as fases depositando bombs em ordens e lugares estratégicos para destruir obstáculos e monsters.
@@ -54,9 +53,9 @@ Monsters :: Se movimentam e não lançam bombas. Alguns possuem habilidades como
 Powerup :: São ítens que modificam as características de um Character (como velocidade, máximo de Bombs, força da Bomb, capacidade de atravessar Soft Blocks). Aparecem no Grid de forma aparentemente aleatória quando um Monster ou Soft Block é destruído. 
 
 Blocks :: São blocos no Grid 
-** _Soft Blocks_: que não são destrutíveis por explosões. Não podem ser atravessados.
+** _Hard Blocks_: que não são destrutíveis por explosões. Não podem ser atravessados.
 
-** _Hard Blocks_: Os blocos que podem ser destrutíveis com explosões. Normalmente Monsters ou Characters não podem ocupar a mesma posição no Grid que um Soft Block, no entanto, Characters podem adquirir um Powerup que o permitem ocupar a mesma célula que um Soft Block e utilizar esta célula como caminho. Alguns Monsters podem atravessar Soft Blocks. 
+** _Soft Blocks_: Os blocos que podem ser destrutíveis com explosões. Normalmente Monsters ou Characters não podem ocupar a mesma posição no Grid que um Soft Block, no entanto, Characters podem adquirir um Powerup que o permitem ocupar a mesma célula que um Soft Block e utilizar esta célula como caminho. Alguns Monsters podem atravessar Soft Blocks. 
 
 Bombs :: Geram Explosões. Podem se movimentar no grid quando sofrerem um Kick (chute) por um Character que possui esse Powerup.
 
