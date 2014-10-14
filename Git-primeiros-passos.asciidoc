@@ -54,6 +54,6 @@ Volte a interface web do github, na página do seu repositório
 
 TIP: Teve dificuldades para concluir este roteiro? Melhore este artigo!
 
-TIP: Próximo passo: [[Git para Iniciantes]]
+TIP: Próximo passo: link:Git-para-Iniciantes[Git para Iniciantes]
 
 
