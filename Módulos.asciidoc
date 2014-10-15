@@ -21,7 +21,7 @@ O módulo life do jogo tem o intuito de contabilizar a quantidade de vida dos ch
 
 *Invencible*
 
-. Esta característica evita dados.
+. Esta característica evita danos.
 . Esta característica dura um tempo limitado (270 turnos)
 . Character é Invencible ao ser criado.
 
