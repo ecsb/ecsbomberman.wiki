@@ -29,7 +29,7 @@ O módulo life do jogo tem o intuito de contabilizar a quantidade de vida dos ch
 Components que interagem com este módulo:
 
 * Life
-** health (número de dados que a entity pode receber sem que seja iniciada uma nova tentativa)
+** health (número de danos que a entity pode receber sem que seja iniciada uma nova tentativa)
 ** availableTries (número de tentativas)
 
 === System
