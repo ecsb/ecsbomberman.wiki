@@ -18,10 +18,7 @@ TIP: Nos passos a seguir, as linhas iniciadas em $ se referem a comandos na ferr
 . Clone o projeto em uma pasta local
 
  $git clone https://github.com/<seu_usuario>/bomberman
-
-. Clonar o Projeto em Uma nova pasta
-
- $ git clone 
+ 
 
 . Edite o arquivo contributors.txt inserindo seu nome, grupo e usuário git.
 
