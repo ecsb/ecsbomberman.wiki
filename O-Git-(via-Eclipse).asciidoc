@@ -7,7 +7,7 @@ Terminada essa fase, é só:
 . Adicionar um controle de versão ao projeto: Team -> Add to Index
 . E fazer o commit: Team -> Remote -> Push
 . Preencher:
-** URI: https://github.com/seu_nome/bomberman.git
+** URI: https://github.com/seu_nome/ecsbomberman.git
 ** HOST: github.com/
 ** REPOSITORY PATH: /seu_nome/bomberman
 ** PROTOCOL: HTTPS
