@@ -2,7 +2,7 @@ By Dayanne Fernandes
 
 Após instalar o git hub no seu computador, sendo windows ou linux, tanto faz, você vai abrir seu shell e digitar os seguintes comandos dentro da pasta onde foi instalado o git (caso não tenha sido instalado uma pasta então crie alguma para guardar seus projetos futuros do git):
 
-git clone https://github.com/gabrielsr/bomberman
+git clone https://github.com/ecsb/ecsbomberman
 - Clona o repositório que eu copiei do original
 
 git branch
