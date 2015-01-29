@@ -31,7 +31,7 @@ A sequência de trabalho é a seguinte:
 
 O Git enxerga um repositório como um grafo de commits. Cada commit é identificado pelo hash de seu conteúdo. Por exemplo, um repositório que tem 5 commits no branch master e mais 2 commits no branch develop seria assim:
 
-image::https://github.com/gabrielsr/bomberman/blob/master/docs/img/Grafo_git.png[Grafo Git]
+image::https://github.com/ecsb/ecsbomberman/blob/master/docs/img/Grafo_git.png[Grafo Git]
 
 
 Os nomes em azul são '''hashs''' que identificam os commits. Os nomes em amarelo são '''refs''' que identificam os branches. '''HEAD''' é um ponteiro especial que indica em que lugar do repositório você está.
@@ -41,7 +41,7 @@ Os nomes em azul são '''hashs''' que identificam os commits. Os nomes em amarel
 
 Os arquivos sob controle do Git podem estar em uma dessas áreas:
 
-image::https://github.com/gabrielsr/bomberman/blob/master/docs/img/areas_git.png[Areas Git]
+image::https://github.com/ecsb/ecsbomberman/blob/master/docs/img/areas_git.png[Areas Git]
 
 Working Directory:: Aqui estão os arquivos que você vê em seu disco. As alterações que você fizer, irão alterar os arquivos que estão aqui.
 
@@ -89,7 +89,7 @@ Se você não conseguir usar algum comando, peça ajuda ao Git. Para ver a ajuda
 
 Para importar um projeto, usando o comando clone. O comando '''clone''' cria um repositório local a partir de um repositório remoto. Por exemplo, para clonar o projeto chamado bomberman, entre na pasta que deseja clonar o projeto com o comando cd, depois digite:
 
- $ git clone https://github.com/gabrielsr/bomberman.git
+ $ git clone https://github.com/ecsb/ecsbomberman.git
  Cloning into 'bomberman'...
  done.
 
