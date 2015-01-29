@@ -3,7 +3,7 @@ Primeiros Passos
 
 . Logado com seu usuário, vá até a home do projeto em:
 
- https://github.com/gabrielsr/bomberman/
+ https://github.com/ecsb/ecsbomberman/
 
 . Faça um FORK (botão no canto superior direito)
 
@@ -17,7 +17,7 @@ TIP: Nos passos a seguir, as linhas iniciadas em $ se referem a comandos na ferr
 
 . Clone o projeto em uma pasta local
 
- $git clone https://github.com/<seu_usuario>/bomberman
+ $git clone https://github.com/<seu_usuario>/ecsbomberman
  
 
 . Edite o arquivo contributors.txt inserindo seu nome, grupo e usuário git.
@@ -37,11 +37,11 @@ TIP: Nos passos a seguir, as linhas iniciadas em $ se referem a comandos na ferr
 
 Volte a interface web do github, na página do seu repositório
  
- $git clone https://github.com/<seu_usuario>/bomberman
+ $git clone https://github.com/<seu_usuario>/ecsbomberman
  
 . Faça um pull request
 
-> This branch is 1 commit ahead of gabrielsr:master    [Pull Request]
+> This branch is 1 commit ahead of ecsb:master    [Pull Request]
 
 	O Git Hub te apresenta um relatório das mudanças que você está submetendo. 
 
