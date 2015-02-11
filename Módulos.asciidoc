@@ -460,3 +460,34 @@ CollisionEvent::
 MovementCommandEvent:: Comandos de movimento da entidade. 
 
 === Testes
+
+Throw Module
+------------------
+
+O módulo Throw tem por principal funcionalidade tratar do evento de lançamento de uma bomba. Quando o character pega o power up de lançamento de bombas, ele adquire a habilidade de lançar bombas por sobre hard blocks, soft blocks ou qualquer outra entity num determinado raio.
+
+=== Responsabilidades
+
+* Lançar bombas na direção em que o character está olhando.
+* Cuidar para que a bomba não seja lançada sobre outra entidade.
+
+=== Components
+
+* CellPlacement
+* Bomb
+* PowerupType
+** TypeId
+* Timer
+
+=== System
+
+==== Events Tratados
+
+BallisticMovementCompleted:: Realiza o evento de lançamento da bomba propriamente dito.
+
+==== Eventos Gerados
+
+
+=== Testes
+
+throwBombTest:: Testa se a bomba foi lançada com sucesso.
