@@ -494,7 +494,6 @@ BallisticMovementCompleted:: Realiza o evento de lançamento da bomba propriamen
 
 throwBombTest:: Testa se a bomba foi lançada com sucesso.
 
-
 Life Module
 ------------
 
