@@ -418,8 +418,7 @@ Components que interagem com este módulo:
 ==== Events Tratados
 
 * CollisionEvent 
- Character - Bomb :: gera dano no Character
-==== Events Gerados
+ Character - Bomb :: chuta a bomba.
 === Testes
 
 testCheckIfCanKickBombs:: Testa se quando um personagem em condições de chutar bombas colide com a bomba, se a posição da bomba está sofrendo variações.
