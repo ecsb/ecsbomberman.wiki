@@ -396,7 +396,7 @@ ActionCommandEvent:: Comandos de ações da entidade, como DROP_BOMB e EXPLODE_R
 
 === Testes
 
-Life Module
+Life Kick
 ------------
 
 O módulo Kick é responsável por, uma vez que haja uma colisão, verificar se a mesma tem as condições esperadas para desencadear o ato de chutar uma bomba. Se as condições esperadas foram encontradas, então são chamados alguns métodos que geram o evento de chutar a bomba.
