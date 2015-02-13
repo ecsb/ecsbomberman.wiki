@@ -493,3 +493,38 @@ BallisticMovementCompleted:: Realiza o evento de lançamento da bomba propriamen
 === Testes
 
 throwBombTest:: Testa se a bomba foi lançada com sucesso.
+
+
+Life Module
+------------
+
+O módulo Kick é responsável por, uma vez que haja uma colisão, verificar se a mesma tem as condições esperadas para desencadear o ato de chutar uma bomba. Se as condições esperadas foram encontradas, então são chamados alguns métodos que geram o evento de chutar a bomba.
+
+
+=== Responsabilidades
+Tem as condições esperadas para 
+. Tratar colisões que levem a bomba a ser chutada
+=== Components 
+Components que interagem com este módulo:
+
+* PowerUpInventory
+** PowerType(tipos de PowerUps disponíveis no jogo)
+*Movable
+**Direction(usado neste módulo para saber a direção a qual a bomba está sendo chutada)
+*Velocity(componente incluído na bomba para dar movimento)
+=== System
+
+==== Events Tratados
+
+* CollisionEvent 
+ Character - Bomb :: gera dano no Character
+==== Events Gerados
+=== Testes
+
+testCheckIfCanKickBombs:: Testa se quando um personagem em condições de chutar bombas colide com a bomba, se a posição da bomba está sofrendo variações.
+
+testCheckIfCanNotKickBombs:: Testa se quando um personagem em que não está em condições de chutar bombas colide com a bomba, se a posição da bomba se mantem a mesma.
+
+
+testBombDirection:: Testa quando a bomba é chutada com uma determinada direção, se a velocidade é imposta no eixo correto. 
+
