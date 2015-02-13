@@ -404,16 +404,15 @@ O módulo Kick é responsável por, uma vez que haja uma colisão, verificar se 
 
 
 === Responsabilidades
-Tem as condições esperadas para 
-. Tratar colisões que levem a bomba a ser chutada.
+Tem as condições esperadas para tratar colisões que levem a bomba a ser chutada.
 === Components 
 Components que interagem com este módulo:
 
 * PowerUpInventory
 ** PowerType(tipos de PowerUps disponíveis no jogo)
 *Movable
-**Direction(usado neste módulo para saber a direção a qual a bomba está sendo chutada)
-*Velocity(componente incluído na bomba para dar movimento)
+**Direction(usado neste módulo para saber a direção a qual a bomba está sendo chutada).
+*Velocity(componente incluído na bomba para dar movimento).
 === System
 
 ==== Events Tratados
